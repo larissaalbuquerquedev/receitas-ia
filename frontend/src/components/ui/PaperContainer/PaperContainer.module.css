@@ -1,0 +1,22 @@
+.paper {
+  background-color: var(--color-parchment);
+  padding: var(--space-xl);
+  border-radius: 2px;
+  box-shadow: var(--shadow-paper);
+  position: relative;
+  border: 1px solid rgba(0,0,0,0.05);
+  background-image: 
+    linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px),
+    radial-gradient(circle at 50% 50%, rgba(255,255,255,0.1) 0%, transparent 100%);
+  background-size: 100% 1.5rem, 100% 100%;
+}
+
+.paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 3rem;
+  bottom: 0;
+  width: 1px;
+  background-color: rgba(196, 106, 74, 0.2); /* Terracotta with opacity */
+}

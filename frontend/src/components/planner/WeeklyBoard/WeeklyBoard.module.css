@@ -1,0 +1,9 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+  overflow-x: auto;
+  padding-bottom: var(--space-md);
+  min-width: 1000px;
+}

@@ -1,0 +1,98 @@
+.column {
+  background-color: var(--color-cream);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  border: 1px dashed var(--color-parchment);
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dayLabel {
+  text-align: center;
+  margin: 0 0 var(--space-md) 0;
+  color: var(--color-coffee);
+  border-bottom: 1px solid var(--color-parchment);
+  padding-bottom: var(--space-xs);
+  font-family: var(--font-display);
+}
+
+.mealList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  flex: 1;
+}
+
+.mealCard {
+  background-color: white;
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: var(--color-terracotta);
+  cursor: pointer;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.emptyRecipes {
+  text-align: center;
+  padding: var(--space-lg);
+  color: var(--color-coffee);
+  opacity: 0.7;
+}
+
+.addBtn {
+  margin-top: auto;
+  background: none;
+  border: 1px dashed var(--color-terracotta);
+  color: var(--color-terracotta);
+  padding: var(--space-sm);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-family: var(--font-interface);
+  transition: all 0.2s ease;
+}
+
+.addBtn:hover {
+  background-color: rgba(196, 106, 74, 0.05);
+}
+
+.recipeSelector {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.recipeItem {
+  padding: var(--space-md);
+  background-color: white;
+  border: 1px solid var(--color-parchment);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.recipeItem:hover {
+  background-color: var(--color-parchment);
+}
+
+.recipeCat {
+  font-size: 0.75rem;
+  color: var(--color-terracotta);
+  text-transform: uppercase;
+  font-weight: 600;
+}
